@@ -739,6 +739,7 @@ version = "0.4.3"
 source = { virtual = "." }
 dependencies = [
     { name = "alive-progress" },
+    { name = "anthropic" },
     { name = "apscheduler" },
     { name = "ddgs" },
     { name = "discord-py" },
@@ -757,6 +758,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "alive-progress", specifier = ">=3.3.0" },
+    { name = "anthropic", specifier = ">=1.12.1,<2" },
     { name = "apscheduler", specifier = "<4" },
     { name = "ddgs", specifier = ">=9.11.4" },
     { name = "discord-py", specifier = ">=2.7.1" },

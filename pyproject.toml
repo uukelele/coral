@@ -5,6 +5,7 @@ description = "Coral is an AI agent, originally from TitanOS Nebula. It has migr
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "anthropic>=1.12.1,<2",
     "alive-progress>=3.3.0",
     "apscheduler<4",
     "ddgs>=9.11.4",
